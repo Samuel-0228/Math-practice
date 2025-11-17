@@ -25,4 +25,4 @@ This repository contains C++ programs designed to help students practice basic a
 1. Clone the repository:
    ```bash
    git clone https://github.com/Samuel-0228/Math-practice.git
-   cd You-know-math?
+   cd Math-practice
